@@ -13,3 +13,5 @@
 - 2026-10-23 | EXIT_SL          | GLENMARK     | qty     20 | @ 2,148.52
 - 2026-10-26 | ENTRY            | LAURUSLABS   | qty     22 | @ 2,058.90
 - 2026-11-23 | EXIT_T1          | KOTAKBANK    | qty     60 | @ 518.30
+- 2026-11-30 | EXIT_T1          | MCX          | qty      8 | @ 4,092.50
+- 2026-11-30 | EXIT_T1          | LAURUSLABS   | qty     11 | @ 2,553.04
